@@ -1,0 +1,3 @@
+A DIFERENÇA COM E SEM INDEX
+
+A diferença do uso e não uso de index é que utilizando o index a consulta é mais rápida.
